@@ -1,12 +1,12 @@
 {
-  "atualizado_em": "2026-12-04T07:19:00.470534+00:00",
+  "atualizado_em": "2026-12-04T17:42:32.753063+00:00",
   "total_geradores": 8,
   "geradores": [
     {
       "equipamento": "Gerador 01 - C400D6B Série: D22T057618",
       "status_operacional": "Operando",
-      "horimetro": 620.8,
-      "delta_horimetro": 0.0,
+      "horimetro": 624.8,
+      "delta_horimetro": 4.0,
       "status_anterior": "Operando",
       "status_mudou": false,
       "status_mudou_em": null,
@@ -14,20 +14,20 @@
       "ultima_preventiva": "2026-11-12",
       "proxima_preventiva": "2027-05-12",
       "relatorio_dcco": "",
-      "observacoes": "",
+      "observacoes": "flexivel quebrado",
       "status": "🟢 Em Dia",
       "url": "https://messigean18s-team.monday.com/boards/18415734554/pulses/12156579661",
       "inspecao": {
-        "data": "2026-11-06",
+        "data": "2026-12-04",
         "turno": "1º Turno",
         "inspetor": "Paulo Ricardo",
-        "horimetro": 596.0,
-        "situacao": "Conforme",
-        "observacoes": "",
+        "horimetro": 624.8,
+        "situacao": "Atenção",
+        "observacoes": "Tubo flexivel quebrado",
         "componentes": [
           {
             "nome": "Nível de Água",
-            "status": "conforme"
+            "status": "nao_conforme"
           },
           {
             "nome": "Correia Alternador",
@@ -43,7 +43,7 @@
           },
           {
             "nome": "Tubo Flexível",
-            "status": "conforme"
+            "status": "nao_conforme"
           },
           {
             "nome": "Nível de Óleo",
@@ -67,6 +67,8 @@
           }
         ],
         "nao_conformes": [
+          "Nível de Água",
+          "Tubo Flexível",
           "Conservação e Limpeza"
         ],
         "pendencias_abertas": [
@@ -165,10 +167,35 @@
               "Conservação e Limpeza"
             ],
             "observacoes": ""
+          },
+          {
+            "data": "2026-12-04",
+            "status": "🟡 Aberta",
+            "componentes": [
+              "Nível de Água",
+              "Tubo Flexível",
+              "Conservação e Limpeza"
+            ],
+            "observacoes": "Tubo flexivel quebrado"
           }
         ],
-        "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13488759350",
+        "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13718149069",
         "historico": [
+          {
+            "data": "2026-12-04",
+            "turno": "1º Turno",
+            "inspetor": "Paulo Ricardo",
+            "horimetro": 624.8,
+            "situacao": "Atenção",
+            "observacoes": "Tubo flexivel quebrado",
+            "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13718149069",
+            "nao_conformes": [
+              "Nível de Água",
+              "Tubo Flexível",
+              "Conservação e Limpeza"
+            ],
+            "conformes": 7
+          },
           {
             "data": "2026-11-06",
             "turno": "1º Turno",
@@ -259,19 +286,6 @@
               "Conservação e Limpeza"
             ],
             "conformes": 9
-          },
-          {
-            "data": "2026-08-14",
-            "turno": "1º Turno",
-            "inspetor": "Iran Batista",
-            "horimetro": 499.9,
-            "situacao": "Conforme",
-            "observacoes": "Feito reset para ligar",
-            "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/12806180266",
-            "nao_conformes": [
-              "Conservação e Limpeza"
-            ],
-            "conformes": 9
           }
         ]
       }
@@ -279,8 +293,8 @@
     {
       "equipamento": "Gerador 02 - C400D6B Série: C22T057571",
       "status_operacional": "Operando",
-      "horimetro": 625.8,
-      "delta_horimetro": 0.0,
+      "horimetro": 629.8,
+      "delta_horimetro": 4.0,
       "status_anterior": "Operando",
       "status_mudou": false,
       "status_mudou_em": null,
@@ -292,10 +306,10 @@
       "status": "🟢 Em Dia",
       "url": "https://messigean18s-team.monday.com/boards/18415734554/pulses/12156716029",
       "inspecao": {
-        "data": "2026-11-06",
+        "data": "2026-12-04",
         "turno": "1º Turno",
         "inspetor": "Paulo Ricardo",
-        "horimetro": 595.4,
+        "horimetro": 629.8,
         "situacao": "Conforme",
         "observacoes": "",
         "componentes": [
@@ -432,10 +446,31 @@
               "Conservação e Limpeza"
             ],
             "observacoes": ""
+          },
+          {
+            "data": "2026-12-04",
+            "status": "🟡 Aberta",
+            "componentes": [
+              "Conservação e Limpeza"
+            ],
+            "observacoes": ""
           }
         ],
-        "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13488760062",
+        "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13718181944",
         "historico": [
+          {
+            "data": "2026-12-04",
+            "turno": "1º Turno",
+            "inspetor": "Paulo Ricardo",
+            "horimetro": 629.8,
+            "situacao": "Conforme",
+            "observacoes": "",
+            "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13718181944",
+            "nao_conformes": [
+              "Conservação e Limpeza"
+            ],
+            "conformes": 9
+          },
           {
             "data": "2026-11-06",
             "turno": "1º Turno",
@@ -528,31 +563,18 @@
               "Conservação e Limpeza"
             ],
             "conformes": 9
-          },
-          {
-            "data": "2026-08-14",
-            "turno": "1º Turno",
-            "inspetor": "Iran Batista",
-            "horimetro": 500.1,
-            "situacao": "Conforme",
-            "observacoes": "",
-            "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/12806195865",
-            "nao_conformes": [
-              "Conservação e Limpeza"
-            ],
-            "conformes": 9
           }
         ]
       }
     },
     {
       "equipamento": "Gerador 03 - C400D6B Série: C22T057467",
-      "status_operacional": "Operando",
+      "status_operacional": "Manutençao",
       "horimetro": 571.0,
       "delta_horimetro": 0.0,
       "status_anterior": "Operando",
-      "status_mudou": false,
-      "status_mudou_em": null,
+      "status_mudou": true,
+      "status_mudou_em": "2026-12-04T17:42:32.753063+00:00",
       "ultimo_teste": "2026-11-06",
       "ultima_preventiva": "2026-11-12",
       "proxima_preventiva": "2027-05-12",
@@ -806,8 +828,8 @@
     {
       "equipamento": "Gerador 04 - C400D6B Série: C22T057318",
       "status_operacional": "Operando",
-      "horimetro": 596.5,
-      "delta_horimetro": 0.0,
+      "horimetro": 600.5,
+      "delta_horimetro": 4.0,
       "status_anterior": "Operando",
       "status_mudou": false,
       "status_mudou_em": null,
@@ -819,10 +841,10 @@
       "status": "🟢 Em Dia",
       "url": "https://messigean18s-team.monday.com/boards/18415734554/pulses/12156690448",
       "inspecao": {
-        "data": "2026-11-06",
+        "data": "2026-12-04",
         "turno": "1º Turno",
         "inspetor": "Paulo Ricardo",
-        "horimetro": 569.3,
+        "horimetro": 600.5,
         "situacao": "Conforme",
         "observacoes": "",
         "componentes": [
@@ -958,10 +980,31 @@
               "Conservação e Limpeza"
             ],
             "observacoes": ""
+          },
+          {
+            "data": "2026-12-04",
+            "status": "🟡 Aberta",
+            "componentes": [
+              "Conservação e Limpeza"
+            ],
+            "observacoes": ""
           }
         ],
-        "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13488770629",
+        "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13718177223",
         "historico": [
+          {
+            "data": "2026-12-04",
+            "turno": "1º Turno",
+            "inspetor": "Paulo Ricardo",
+            "horimetro": 600.5,
+            "situacao": "Conforme",
+            "observacoes": "",
+            "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13718177223",
+            "nao_conformes": [
+              "Conservação e Limpeza"
+            ],
+            "conformes": 9
+          },
           {
             "data": "2026-11-06",
             "turno": "1º Turno",
@@ -1048,19 +1091,6 @@
             "situacao": "Conforme",
             "observacoes": "Mensagen de warning no painel",
             "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/12806233826",
-            "nao_conformes": [
-              "Conservação e Limpeza"
-            ],
-            "conformes": 9
-          },
-          {
-            "data": "2026-08-07",
-            "turno": "1º Turno",
-            "inspetor": "Iran Batista",
-            "horimetro": 485.0,
-            "situacao": "Conforme",
-            "observacoes": "",
-            "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/12747867874",
             "nao_conformes": [
               "Conservação e Limpeza"
             ],
@@ -1332,8 +1362,8 @@
     {
       "equipamento": "Gerador 06 - C400D6B Série: C22T057317",
       "status_operacional": "Operando",
-      "horimetro": 554.7,
-      "delta_horimetro": 0.0,
+      "horimetro": 558.6,
+      "delta_horimetro": 3.9,
       "status_anterior": "Operando",
       "status_mudou": false,
       "status_mudou_em": null,
@@ -1345,12 +1375,12 @@
       "status": "🟢 Em Dia",
       "url": "https://messigean18s-team.monday.com/boards/18415734554/pulses/12156729876",
       "inspecao": {
-        "data": "2026-10-30",
+        "data": "2026-12-04",
         "turno": "1º Turno",
-        "inspetor": "Iran Batista",
-        "horimetro": 535.3,
+        "inspetor": "Paulo Ricardo",
+        "horimetro": 558.6,
         "situacao": "Conforme",
-        "observacoes": "vazamento de oleo",
+        "observacoes": "",
         "componentes": [
           {
             "nome": "Nível de Água",
@@ -1484,10 +1514,31 @@
               "Conservação e Limpeza"
             ],
             "observacoes": "vazamento de oleo"
+          },
+          {
+            "data": "2026-12-04",
+            "status": "🟡 Aberta",
+            "componentes": [
+              "Conservação e Limpeza"
+            ],
+            "observacoes": ""
           }
         ],
-        "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13428786914",
+        "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13718224878",
         "historico": [
+          {
+            "data": "2026-12-04",
+            "turno": "1º Turno",
+            "inspetor": "Paulo Ricardo",
+            "horimetro": 558.6,
+            "situacao": "Conforme",
+            "observacoes": "",
+            "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13718224878",
+            "nao_conformes": [
+              "Conservação e Limpeza"
+            ],
+            "conformes": 9
+          },
           {
             "data": "2026-10-30",
             "turno": "1º Turno",
@@ -1578,19 +1629,6 @@
               "Conservação e Limpeza"
             ],
             "conformes": 9
-          },
-          {
-            "data": "2026-08-07",
-            "turno": "1º Turno",
-            "inspetor": "Iran Batista",
-            "horimetro": 466.9,
-            "situacao": "Conforme",
-            "observacoes": "",
-            "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/12747876038",
-            "nao_conformes": [
-              "Conservação e Limpeza"
-            ],
-            "conformes": 9
           }
         ]
       }
@@ -1598,8 +1636,8 @@
     {
       "equipamento": "Gerador 07 - C400D6B Série: B26T066767",
       "status_operacional": "Operando",
-      "horimetro": 153.4,
-      "delta_horimetro": 0.0,
+      "horimetro": 157.3,
+      "delta_horimetro": 3.9,
       "status_anterior": "Operando",
       "status_mudou": false,
       "status_mudou_em": null,
@@ -1611,10 +1649,10 @@
       "status": "🟢 Em Dia",
       "url": "https://messigean18s-team.monday.com/boards/18415734554/pulses/12156707557",
       "inspecao": {
-        "data": "2026-11-06",
+        "data": "2026-12-04",
         "turno": "1º Turno",
         "inspetor": "Paulo Ricardo",
-        "horimetro": 119.3,
+        "horimetro": 157.3,
         "situacao": "Conforme",
         "observacoes": "",
         "componentes": [
@@ -1758,10 +1796,31 @@
               "Conservação e Limpeza"
             ],
             "observacoes": ""
+          },
+          {
+            "data": "2026-12-04",
+            "status": "🟡 Aberta",
+            "componentes": [
+              "Conservação e Limpeza"
+            ],
+            "observacoes": ""
           }
         ],
-        "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13488823635",
+        "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13718242070",
         "historico": [
+          {
+            "data": "2026-12-04",
+            "turno": "1º Turno",
+            "inspetor": "Paulo Ricardo",
+            "horimetro": 157.3,
+            "situacao": "Conforme",
+            "observacoes": "",
+            "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13718242070",
+            "nao_conformes": [
+              "Conservação e Limpeza"
+            ],
+            "conformes": 9
+          },
           {
             "data": "2026-11-06",
             "turno": "1º Turno",
@@ -1853,19 +1912,6 @@
               "Conservação e Limpeza"
             ],
             "conformes": 9
-          },
-          {
-            "data": "2026-08-14",
-            "turno": "1º Turno",
-            "inspetor": "Iran Batista",
-            "horimetro": 23.5,
-            "situacao": "Conforme",
-            "observacoes": "",
-            "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/12806307595",
-            "nao_conformes": [
-              "Conservação e Limpeza"
-            ],
-            "conformes": 9
           }
         ]
       }
@@ -1873,8 +1919,8 @@
     {
       "equipamento": "Gerador 08 - C400D6B Série: B26T066768",
       "status_operacional": "Operando",
-      "horimetro": 153.5,
-      "delta_horimetro": 0.0,
+      "horimetro": 157.5,
+      "delta_horimetro": 4.0,
       "status_anterior": "Operando",
       "status_mudou": false,
       "status_mudou_em": null,
@@ -1886,10 +1932,10 @@
       "status": "🟢 Em Dia",
       "url": "https://messigean18s-team.monday.com/boards/18415734554/pulses/12156730950",
       "inspecao": {
-        "data": "2026-11-06",
+        "data": "2026-12-04",
         "turno": "1º Turno",
         "inspetor": "Paulo Ricardo",
-        "horimetro": 118.7,
+        "horimetro": 157.5,
         "situacao": "Conforme",
         "observacoes": "",
         "componentes": [
@@ -2025,10 +2071,31 @@
               "Conservação e Limpeza"
             ],
             "observacoes": ""
+          },
+          {
+            "data": "2026-12-04",
+            "status": "🟡 Aberta",
+            "componentes": [
+              "Conservação e Limpeza"
+            ],
+            "observacoes": ""
           }
         ],
-        "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13488817234",
+        "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13718251610",
         "historico": [
+          {
+            "data": "2026-12-04",
+            "turno": "1º Turno",
+            "inspetor": "Paulo Ricardo",
+            "horimetro": 157.5,
+            "situacao": "Conforme",
+            "observacoes": "",
+            "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/13718251610",
+            "nao_conformes": [
+              "Conservação e Limpeza"
+            ],
+            "conformes": 9
+          },
           {
             "data": "2026-11-06",
             "turno": "1º Turno",
@@ -2116,19 +2183,6 @@
             "situacao": "Conforme",
             "observacoes": "Mensagens de aviso 3457 sens perca tens bar",
             "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/12866332418",
-            "nao_conformes": [
-              "Conservação e Limpeza"
-            ],
-            "conformes": 9
-          },
-          {
-            "data": "2026-08-14",
-            "turno": "1º Turno",
-            "inspetor": "Iran Batista",
-            "horimetro": 20.3,
-            "situacao": "Conforme",
-            "observacoes": "",
-            "url": "https://messigean18s-team.monday.com/boards/18415787937/pulses/12806396569",
             "nao_conformes": [
               "Conservação e Limpeza"
             ],
